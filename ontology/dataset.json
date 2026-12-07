@@ -1,0 +1,1204 @@
+{
+  "dataset": [
+    {
+      "paso": "Para ∫ x^2 sin(x) dx, elijo u = x^2 y dv = sin(x) dx",
+      "categoria": "valido_algebraica_trig",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "En ∫ 3x cos(x) dx, tomo u = 3x y dv = cos(x) dx",
+      "categoria": "valido_algebraica_trig",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Dada ∫ x sin(3x) dx, sea u = x y dv = sin(3x) dx",
+      "categoria": "valido_algebraica_trig",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Resuelvo ∫ (2x+1) cos(5x) dx con u = 2x+1 y dv = cos(5x) dx",
+      "categoria": "valido_algebraica_trig",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Al integrar ∫ x^3 sec^2(x) dx, propongo u = x^3, dv = sec^2(x) dx",
+      "categoria": "valido_algebraica_trig",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Tomemos u = 5x^4 y dv = sin(2x) dx para ∫ 5x^4 sin(2x) dx",
+      "categoria": "valido_algebraica_trig",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Para ∫ (x^2 - x) tan(x) sec(x) dx, hago u = x^2 - x, dv = tan(x)sec(x) dx",
+      "categoria": "valido_algebraica_trig",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "En ∫ 7x cos(x/2) dx, selecciono u = 7x y dv = cos(x/2) dx",
+      "categoria": "valido_algebraica_trig",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Dada la integral ∫ x sin^2(x) dx, hago u = x y dv = sin^2(x) dx",
+      "categoria": "valido_algebraica_trig",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Propongo u = 4x^3 + 1 y dv = csc(x)cot(x) dx para la integral correspondiente",
+      "categoria": "valido_algebraica_trig",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Sea u = 2x y dv = sec(4x)tan(4x) dx en ∫ 2x sec(4x)tan(4x) dx",
+      "categoria": "valido_algebraica_trig",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Para ∫ (x+3) sin(x-1) dx, defino u = x+3 y dv = sin(x-1) dx",
+      "categoria": "valido_algebraica_trig",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "En ∫ 0.5x cos(2x) dx, elijo u = 0.5x y dv = cos(2x) dx",
+      "categoria": "valido_algebraica_trig",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Resuelvo ∫ x^2 csc^2(3x) dx, u = x^2, dv = csc^2(3x) dx",
+      "categoria": "valido_algebraica_trig",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Al ver ∫ 9x^5 sin(x^2) dx, tomo u = 9x^5 y dv = sin(x^2) dx",
+      "categoria": "valido_algebraica_trig",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Voy a integrar ∫ (x^3 + 2x) cos(x) dx, u = x^3+2x, dv = cos(x)dx",
+      "categoria": "valido_algebraica_trig",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Dada ∫ x sin(x) cos(x) dx, hago u = x y dv = sin(x)cos(x) dx",
+      "categoria": "valido_algebraica_trig",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Para ∫ (x-5) sec(x)tan(x) dx, tomo u = x-5, dv = sec(x)tan(x) dx",
+      "categoria": "valido_algebraica_trig",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "En la integral ∫ 3x^2 sin(5x) dx, selecciono u = 3x^2, dv = sin(5x)dx",
+      "categoria": "valido_algebraica_trig",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Propongo u = x^4 y dv = cos(3x) dx para ∫ x^4 cos(3x) dx",
+      "categoria": "valido_algebraica_trig",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Para ∫ ln(x) x^2 dx, tomo u = ln(x) y dv = x^2 dx",
+      "categoria": "valido_log_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "En ∫ x ln(5x) dx, elijo u = ln(5x) y dv = x dx",
+      "categoria": "valido_log_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Dada ∫ (3x+2) log(x) dx, sea u = log(x) y dv = (3x+2) dx",
+      "categoria": "valido_log_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Resuelvo ∫ 7x^3 ln(x^2) dx con u = ln(x^2) y dv = 7x^3 dx",
+      "categoria": "valido_log_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Tomemos u = ln(x+1) y dv = x^2 dx para ∫ x^2 ln(x+1) dx",
+      "categoria": "valido_log_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Al ver ∫ √x ln(x) dx, tomo u = ln(x) y dv = √x dx",
+      "categoria": "valido_log_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Para ∫ ln(3x) dx, hago u = ln(3x) y dv = dx",
+      "categoria": "valido_log_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "En ∫ x^4 ln(2x+1) dx, selecciono u = ln(2x+1) y dv = x^4 dx",
+      "categoria": "valido_log_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Propongo u = log(x^3) y dv = 5x dx para ∫ 5x log(x^3) dx",
+      "categoria": "valido_log_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Dada ∫ x^{-1} ln(x) dx, pero es ∫ ln(x)/x dx, u = ln(x), dv = x^{-1}dx",
+      "categoria": "valido_log_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Resuelvo ∫ (x^2+4) ln(7x) dx, u = ln(7x), dv = (x^2+4)dx",
+      "categoria": "valido_log_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Sea u = ln(x^2+3) y dv = x^3 dx en ∫ x^3 ln(x^2+3) dx",
+      "categoria": "valido_log_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Para ∫ 2x ln(e^x) dx, pero ln(e^x)=x, u=ln(e^x)=x, dv=2x dx, espera, u debe ser log, es trampa, mejor ∫ ln(x^4) 3x dx, u = ln(x^4), dv=3xdx",
+      "categoria": "valido_log_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Al integrar ∫ x^5 ln(4x) dx, hago u = ln(4x) y dv = x^5 dx",
+      "categoria": "valido_log_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "En ∫ (x+7) ln(x) dx, elijo u = ln(x) y dv = (x+7) dx",
+      "categoria": "valido_log_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Tomamos u = ln(x/2) y dv = 9x^2 dx para ∫ 9x^2 ln(x/2) dx",
+      "categoria": "valido_log_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Dada ∫ 4x ln(x) dx, u = ln(x), dv = 4x dx",
+      "categoria": "valido_log_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Para ∫ x^2 ln(√x) dx, simplifico ln(√x) = 0.5 ln(x), u=0.5 ln(x), dv=x^2 dx",
+      "categoria": "valido_log_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "En la integral ∫ (x^3 - x) ln(2x) dx, u = ln(2x), dv = (x^3 - x)dx",
+      "categoria": "valido_log_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Propongo u = ln(x^2+5x) y dv = x dx para ∫ x ln(x^2+5x) dx",
+      "categoria": "valido_log_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Para ∫ arctan(x) dx, tomo u = arctan(x) y dv = dx",
+      "categoria": "valido_inversa_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "En ∫ x arcsin(x) dx, elijo u = arcsin(x) y dv = x dx",
+      "categoria": "valido_inversa_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Dada ∫ 5x^2 arctan(3x) dx, sea u = arctan(3x) y dv = 5x^2 dx",
+      "categoria": "valido_inversa_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Resuelvo ∫ arcsec(x) x^3 dx con u = arcsec(x) y dv = x^3 dx",
+      "categoria": "valido_inversa_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Tomemos u = arccos(2x) y dv = 3x dx para ∫ 3x arccos(2x) dx",
+      "categoria": "valido_inversa_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Al ver ∫ x^4 arctan(x) dx, tomo u = arctan(x) y dv = x^4 dx",
+      "categoria": "valido_inversa_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Para ∫ arccsc(x) x dx, hago u = arccsc(x) y dv = x dx",
+      "categoria": "valido_inversa_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "En ∫ arcsin(5x) dx, selecciono u = arcsin(5x) y dv = dx",
+      "categoria": "valido_inversa_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Propongo u = arctan(x/2) y dv = 7x^3 dx para ∫ 7x^3 arctan(x/2) dx",
+      "categoria": "valido_inversa_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Dada ∫ (2x+1) arcsin(x) dx, hago u = arcsin(x), dv = (2x+1)dx",
+      "categoria": "valido_inversa_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Resuelvo ∫ x arctan(x^2) dx, u = arctan(x^2), dv = x dx",
+      "categoria": "valido_inversa_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Sea u = arccos(x) y dv = x^5 dx en ∫ x^5 arccos(x) dx",
+      "categoria": "valido_inversa_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Para ∫ arcsec(4x) x^2 dx, tomo u = arcsec(4x) y dv = x^2 dx",
+      "categoria": "valido_inversa_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Al integrar ∫ 6x arcsin(3x) dx, hago u = arcsin(3x) y dv = 6x dx",
+      "categoria": "valido_inversa_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "En ∫ x^2 arctan(x) dx, elijo u = arctan(x) y dv = x^2 dx",
+      "categoria": "valido_inversa_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Tomamos u = arccot(2x) y dv = 4x^2 dx para ∫ 4x^2 arccot(2x) dx",
+      "categoria": "valido_inversa_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Dada ∫ 3x^3 arcsin(x/3) dx, u = arcsin(x/3), dv = 3x^3 dx",
+      "categoria": "valido_inversa_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Para ∫ arctan(e^x) dx, aunque la inversa compuesta, u = arctan(e^x), dv = dx",
+      "categoria": "valido_inversa_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "En la integral ∫ x arcsec(x) dx, u = arcsec(x), dv = x dx",
+      "categoria": "valido_inversa_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Propongo u = arcsin(ln(x)) y dv = x dx para ∫ x arcsin(ln(x)) dx",
+      "categoria": "valido_inversa_algebraica",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Para ∫ x e^{2x} dx, elijo u = x y dv = e^{2x} dx",
+      "categoria": "valido_algebraica_exp",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "En ∫ (3x+5) e^x dx, tomo u = 3x+5 y dv = e^x dx",
+      "categoria": "valido_algebraica_exp",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Dada ∫ x^3 5^x dx, sea u = x^3 y dv = 5^x dx",
+      "categoria": "valido_algebraica_exp",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Resuelvo ∫ 7x e^{-x} dx con u = 7x y dv = e^{-x} dx",
+      "categoria": "valido_algebraica_exp",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Tomemos u = x^2 + 1 y dv = 2^{3x} dx para ∫ (x^2+1) 2^{3x} dx",
+      "categoria": "valido_algebraica_exp",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Al ver ∫ 4x^2 e^{-x^2} dx, tomo u = 2x y dv = 2x e^{-x^2} dx, ajuste, u=2x^2? Mejor u = 2x, dv=2x e^{-x^2}dx, válido",
+      "categoria": "valido_algebraica_exp",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Para ∫ (x-3) e^{4x} dx, hago u = x-3 y dv = e^{4x} dx",
+      "categoria": "valido_algebraica_exp",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "En ∫ 0.5x 10^x dx, selecciono u = 0.5x y dv = 10^x dx",
+      "categoria": "valido_algebraica_exp",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Propongo u = x^4 y dv = e^{x/2} dx para ∫ x^4 e^{x/2} dx",
+      "categoria": "valido_algebraica_exp",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Dada ∫ (2x^2+1) 3^x dx, hago u = 2x^2+1, dv = 3^x dx",
+      "categoria": "valido_algebraica_exp",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Resuelvo ∫ x e^{x^2+1} dx, u = x, dv = e^{x^2+1}dx es incorrecto por composición, pero estructuralmente válido en ILATE si ignoramos estrategia. Enfoquemos ∫ 8x e^{-3x} dx, u=8x, dv=e^{-3x}dx",
+      "categoria": "valido_algebraica_exp",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Sea u = 5x^3 y dv = e^{5x} dx en ∫ 5x^3 e^{5x} dx",
+      "categoria": "valido_algebraica_exp",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Para ∫ (x+2) 4^x dx, tomo u = x+2 y dv = 4^x dx",
+      "categoria": "valido_algebraica_exp",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Al integrar ∫ 9x^4 e^{x/3} dx, hago u = 9x^4 y dv = e^{x/3} dx",
+      "categoria": "valido_algebraica_exp",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "En ∫ 6x e^{2x+1} dx, elijo u = 6x y dv = e^{2x+1} dx",
+      "categoria": "valido_algebraica_exp",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Tomamos u = 3x^2 y dv = 7^x dx para ∫ 3x^2 7^x dx",
+      "categoria": "valido_algebraica_exp",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Dada ∫ 2x e^{-4x} dx, u = 2x, dv = e^{-4x} dx",
+      "categoria": "valido_algebraica_exp",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Para ∫ x^5 e^{x} dx, propongo u = x^5 y dv = e^x dx",
+      "categoria": "valido_algebraica_exp",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "En la integral ∫ (x^2+3x) 2^{-x} dx, u = x^2+3x, dv = 2^{-x} dx",
+      "categoria": "valido_algebraica_exp",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Resuelvo ∫ 10x e^{x} dx, u = 10x, dv = e^x dx",
+      "categoria": "valido_algebraica_exp",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Hola profesor, para esta integral ∫ x sin(2x) dx, analizando la ecuación decido que la mejor selección es u = x y el diferencial dv sea sin(2x) dx",
+      "categoria": "valido_ruido_linguistico",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Buenos días, en el ejercicio ∫ ln(x) x^3 dx, después de pensarlo, voy a tomar como función u al logaritmo natural, es decir u = ln(x), y como diferencial dv tomo x^3 dx",
+      "categoria": "valido_ruido_linguistico",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Profesor, para la integral ∫ 2x e^{3x} dx, mi razonamiento es el siguiente: elijo u = 2x porque es algebraica, y entonces dv = e^{3x} dx",
+      "categoria": "valido_ruido_linguistico",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Viendo la integral propuesta ∫ arctan(x) x dx, recordando la regla ILATE, voy a definir u = arctan(x) y por lo tanto dv = x dx. ¿Es correcto profesor?",
+      "categoria": "valido_ruido_linguistico",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Estudiante dice: para ∫ x^2 cos(5x) dx, yo creo que u debe ser x^2 y dv debe ser cos(5x) dx, ¿verdad?",
+      "categoria": "valido_ruido_linguistico",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Ok, entonces si tengo ∫ ln(2x) 5x dx, lo que haría es separar: u es ln(2x), y la parte dv sería 5x dx. Así lo planteo.",
+      "categoria": "valido_ruido_linguistico",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Analicemos ∫ 3x arcsin(2x) dx. Por jerarquía, la inversa va primero, así que u = arcsin(2x) y luego dv = 3x dx. Eso hago.",
+      "categoria": "valido_ruido_linguistico",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Para ∫ (x+4) e^{-x} dx, mi idea es: la algebraica es x+4, esa va como u, y el resto e^{-x}dx va como dv. ¿Está bien?",
+      "categoria": "valido_ruido_linguistico",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Disculpe profe, en la integral ∫ x^3 ln(x+2) dx, yo hago esto: u = ln(x+2) y dv = x^3 dx. Así me enseñaron.",
+      "categoria": "valido_ruido_linguistico",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Hola, resolviendo el problema ∫ sin(4x) x dx, aunque el orden está invertido, yo escojo u = x y dv = sin(4x) dx porque sé que debo priorizar el álgebra sobre la trigonométrica.",
+      "categoria": "valido_ruido_linguistico",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Bueno, para ∫ x^2 2^x dx, pienso que u = x^2 es la algebraica, y entonces el diferencial dv tiene que ser 2^x dx. Es mi elección.",
+      "categoria": "valido_ruido_linguistico",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Maestro, mire esta integral ∫ arctan(3x) dx. Me confunde que no haya x, pero aun así tomo u = arctan(3x) y dv = dx. ¿Es correcto?",
+      "categoria": "valido_ruido_linguistico",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Para ∫ x cos(x/3) dx, el compañero dijo que era fácil, solo hay que tomar u = x y dv = cos(x/3) dx. Yo estoy de acuerdo.",
+      "categoria": "valido_ruido_linguistico",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Estimado profesor, en el examen me salió ∫ x^4 ln(x) dx. Mi procedimiento fue: u = ln(x), dv = x^4 dx. Quisiera saber si empecé bien.",
+      "categoria": "valido_ruido_linguistico",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Paso 1: Identifico los factores en ∫ x e^{2x} dx. u = x, dv = e^{2x} dx. Creo que así se empieza, luego derivo e integro.",
+      "categoria": "valido_ruido_linguistico",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "¡Buenas! Para ∫ 5x^3 sin(x) dx, yo le pongo u = 5x^3 y dv = sin(x) dx. Ese es mi planteamiento inicial.",
+      "categoria": "valido_ruido_linguistico",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Según el orden de prioridades ILATE que vi en clase, para ∫ x^2 e^{-x} dx, coloco u = x^2 y dv = e^{-x} dx. Saludos.",
+      "categoria": "valido_ruido_linguistico",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "A ver, en ∫ arcsin(5x) 2x dx, yo digo que la función inversa va en u, o sea u = arcsin(5x), y dv = 2x dx. ¿Sí se puede?",
+      "categoria": "valido_ruido_linguistico",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "En mi tarea de ∫ 4x ln(3x) dx, yo empecé tomando u = ln(3x) y dv = 4x dx, siguiendo la regla de que log va antes que álgebra.",
+      "categoria": "valido_ruido_linguistico",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Profe, para ∫ sec^2(2x) x dx, yo razono: x es algebraica, va de u, y sec^2(2x) dx va de dv. ¿Me puede revisar?",
+      "categoria": "valido_ruido_linguistico",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Sea u=x, v'=e^x dx",
+      "categoria": "valido_variante_notacion",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Definiendo u=ln(x), dv=x^2 dx",
+      "categoria": "valido_variante_notacion",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "u = arctan(2x) y dv = 3x dx",
+      "categoria": "valido_variante_notacion",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Tomamos: u = x^2+1; dv = sin(3x) dx;",
+      "categoria": "valido_variante_notacion",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "u=x^3, v'=cos(2x)dx",
+      "categoria": "valido_variante_notacion",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "dv = e^{-2x} dx, u = 4x",
+      "categoria": "valido_variante_notacion",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Elijo como u=ln(5x); y como dv=7x dx",
+      "categoria": "valido_variante_notacion",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "u: arcsin(4x), dv: 2x^2 dx",
+      "categoria": "valido_variante_notacion",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Pongo u = 5x-3 y v' = e^{4x}",
+      "categoria": "valido_variante_notacion",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Selección: u=log(x), dv=x dx",
+      "categoria": "valido_variante_notacion",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "u=2x, v'=sec^2(x)dx",
+      "categoria": "valido_variante_notacion",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "dv=3^x dx, u=x^3",
+      "categoria": "valido_variante_notacion",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "u = arccos(5x), dv = x dx",
+      "categoria": "valido_variante_notacion",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Sea u=ln(x^2+1) y sea dv=dx",
+      "categoria": "valido_variante_notacion",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "u = x^4, dv = 2^x dx",
+      "categoria": "valido_variante_notacion",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Defino: u = arctan(x/3) ; dv = 5x^2 dx ;",
+      "categoria": "valido_variante_notacion",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "u parte: 3x^2 ; v' parte: cos(x/4) dx",
+      "categoria": "valido_variante_notacion",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Asigno u = x e y dv = e^{3x}dx, con y por 'y' en borrador.",
+      "categoria": "valido_variante_notacion",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "u= sin^2(x)? no, u=x, dv=sin^2(x)dx, correcto.",
+      "categoria": "valido_variante_notacion",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "dv = sin(5x) dx, y la otra función u = 8x",
+      "categoria": "valido_variante_notacion",
+      "etiqueta": 1.0
+    },
+    {
+      "paso": "Para ∫ x e^x dx, elijo u = e^x y dv = x dx",
+      "categoria": "error_ilate_exp_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "En ∫ 2x 3^x dx, tomo u = 3^x y dv = 2x dx",
+      "categoria": "error_ilate_exp_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Dada ∫ x^2 e^{2x} dx, sea u = e^{2x} y dv = x^2 dx",
+      "categoria": "error_ilate_exp_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Resuelvo ∫ (x+1) 5^x dx con u = 5^x y dv = (x+1) dx",
+      "categoria": "error_ilate_exp_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Tomemos u = e^{-x} y dv = 4x^3 dx para ∫ 4x^3 e^{-x} dx",
+      "categoria": "error_ilate_exp_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Al ver ∫ x e^{x^2} dx, tomo u = e^{x^2} y dv = x dx",
+      "categoria": "error_ilate_exp_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Para ∫ 3x 2^{x} dx, hago u = 2^{x} y dv = 3x dx",
+      "categoria": "error_ilate_exp_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "En ∫ x^4 10^x dx, selecciono u = 10^x y dv = x^4 dx",
+      "categoria": "error_ilate_exp_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Propongo u = e^{3x+1} y dv = 7x dx para ∫ 7x e^{3x+1} dx",
+      "categoria": "error_ilate_exp_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Dada ∫ 5x e^x dx, hago u = e^x, dv = 5x dx",
+      "categoria": "error_ilate_exp_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Resuelvo ∫ x^3 4^{-x} dx, u = 4^{-x}, dv = x^3 dx",
+      "categoria": "error_ilate_exp_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Sea u = 9^x y dv = 2x^2 dx en ∫ 2x^2 9^x dx",
+      "categoria": "error_ilate_exp_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Para ∫ (3x^2+2) e^x dx, tomo u = e^x y dv = (3x^2+2) dx",
+      "categoria": "error_ilate_exp_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Al integrar ∫ x e^{-4x} dx, hago u = e^{-4x} y dv = x dx",
+      "categoria": "error_ilate_exp_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "En ∫ 6x 7^x dx, elijo u = 7^x y dv = 6x dx",
+      "categoria": "error_ilate_exp_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Tomamos u = e^{2x} cos(x) y dv = dx, pero e^{2x} sola: u = e^{x/2}, dv = 4x dx",
+      "categoria": "error_ilate_exp_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Dada ∫ 8x e^{5x} dx, u = e^{5x}, dv = 8x dx",
+      "categoria": "error_ilate_exp_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Para ∫ x^5 e^{2x} dx, propongo u = e^{2x} y dv = x^5 dx",
+      "categoria": "error_ilate_exp_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "En la integral ∫ x e^{x} dx, yo digo u = e^x y dv = x dx",
+      "categoria": "error_ilate_exp_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Resuelvo ∫ e^{3x} x^2 dx, tomo u = e^{3x}, dv = x^2 dx",
+      "categoria": "error_ilate_exp_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Para ∫ x^2 sin(x) dx, elijo u = sin(x) y dv = x^2 dx",
+      "categoria": "error_ilate_trig_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "En ∫ 3x cos(2x) dx, tomo u = cos(2x) y dv = 3x dx",
+      "categoria": "error_ilate_trig_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Dada ∫ x^3 tan(x) dx, sea u = tan(x) y dv = x^3 dx",
+      "categoria": "error_ilate_trig_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Resuelvo ∫ (x+2) sec^2(x) dx con u = sec^2(x) y dv = (x+2) dx",
+      "categoria": "error_ilate_trig_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Tomemos u = sin(5x) y dv = 7x^2 dx para ∫ 7x^2 sin(5x) dx",
+      "categoria": "error_ilate_trig_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Al ver ∫ 4x cos(x) dx, tomo u = cos(x) y dv = 4x dx",
+      "categoria": "error_ilate_trig_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Para ∫ 5x^3 csc(x)cot(x) dx, hago u = csc(x)cot(x) y dv = 5x^3 dx",
+      "categoria": "error_ilate_trig_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "En ∫ 2x sec(x) dx, selecciono u = sec(x) y dv = 2x dx",
+      "categoria": "error_ilate_trig_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Propongo u = cos(3x) y dv = 9x dx para ∫ 9x cos(3x) dx",
+      "categoria": "error_ilate_trig_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Dada ∫ x^4 sin(2x) dx, hago u = sin(2x), dv = x^4 dx",
+      "categoria": "error_ilate_trig_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Resuelvo ∫ 6x sec(x)tan(x) dx, u = sec(x)tan(x), dv = 6x dx",
+      "categoria": "error_ilate_trig_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Sea u = sin(x/2) y dv = 3x^2 dx en ∫ 3x^2 sin(x/2) dx",
+      "categoria": "error_ilate_trig_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Para ∫ x csc^2(x) dx, tomo u = csc^2(x) y dv = x dx",
+      "categoria": "error_ilate_trig_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Al integrar ∫ 8x^2 cos(4x) dx, hago u = cos(4x) y dv = 8x^2 dx",
+      "categoria": "error_ilate_trig_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "En ∫ x sin(6x) dx, elijo u = sin(6x) y dv = x dx",
+      "categoria": "error_ilate_trig_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Tomamos u = cos(x) y dv = x^3 dx para ∫ x^3 cos(x) dx",
+      "categoria": "error_ilate_trig_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Dada ∫ 10x tan(2x) dx, u = tan(2x), dv = 10x dx",
+      "categoria": "error_ilate_trig_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Para ∫ 2x^2 sin(3x) dx, propongo u = sin(3x) y dv = 2x^2 dx",
+      "categoria": "error_ilate_trig_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "En la integral ∫ (x-1) cos(7x) dx, u = cos(7x), dv = (x-1) dx",
+      "categoria": "error_ilate_trig_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Resuelvo ∫ x^2 cos(2x) dx, yo pongo u = cos(2x), dv = x^2 dx",
+      "categoria": "error_ilate_trig_alg",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Para ∫ x ln(x) dx, elijo u = x y dv = ln(x) dx",
+      "categoria": "error_ilate_alg_log",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "En ∫ 3x^2 log(x) dx, tomo u = 3x^2 y dv = log(x) dx",
+      "categoria": "error_ilate_alg_log",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Dada ∫ (x+5) ln(2x) dx, sea u = x+5 y dv = ln(2x) dx",
+      "categoria": "error_ilate_alg_log",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Resuelvo ∫ 7x ln(x^3) dx con u = 7x y dv = ln(x^3) dx",
+      "categoria": "error_ilate_alg_log",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Tomemos u = x^2 + 1 y dv = ln(x) dx para ∫ (x^2+1) ln(x) dx",
+      "categoria": "error_ilate_alg_log",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Al ver ∫ 4x^3 ln(5x) dx, tomo u = 4x^3 y dv = ln(5x) dx",
+      "categoria": "error_ilate_alg_log",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Para ∫ ln(x) dx, hago u = x y dv = ln(x) dx... espera, u=1? No, u=x, dv=ln(x)dx",
+      "categoria": "error_ilate_alg_log",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "En ∫ 2x ln(x+1) dx, selecciono u = 2x y dv = ln(x+1) dx",
+      "categoria": "error_ilate_alg_log",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Propongo u = x^3 y dv = log(2x) dx para ∫ x^3 log(2x) dx",
+      "categoria": "error_ilate_alg_log",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Dada ∫ 9x^2 ln(x) dx, hago u = 9x^2, dv = ln(x) dx",
+      "categoria": "error_ilate_alg_log",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Resuelvo ∫ (x-4) ln(3x) dx, u = x-4, dv = ln(3x) dx",
+      "categoria": "error_ilate_alg_log",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Sea u = x^5 y dv = ln(x) dx en ∫ x^5 ln(x) dx",
+      "categoria": "error_ilate_alg_log",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Para ∫ 6x ln(7x) dx, tomo u = 6x y dv = ln(7x) dx",
+      "categoria": "error_ilate_alg_log",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Al integrar ∫ x ln(x^2+4) dx, hago u = x y dv = ln(x^2+4) dx",
+      "categoria": "error_ilate_alg_log",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "En ∫ ln(4x) x^2 dx, elijo u = x^2 y dv = ln(4x) dx",
+      "categoria": "error_ilate_alg_log",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Tomamos u = 2x^2+3 y dv = ln(x) dx para ∫ (2x^2+3) ln(x) dx",
+      "categoria": "error_ilate_alg_log",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Dada ∫ 8x ln(6x) dx, u = 8x, dv = ln(6x) dx",
+      "categoria": "error_ilate_alg_log",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Para ∫ x^4 log(x) dx, propongo u = x^4 y dv = log(x) dx",
+      "categoria": "error_ilate_alg_log",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "En la integral ∫ 5x ln(x) dx, u = 5x, dv = ln(x) dx",
+      "categoria": "error_ilate_alg_log",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Resuelvo ∫ ln(e^x) x dx, u = x, dv = ln(e^x) dx",
+      "categoria": "error_ilate_alg_log",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Para ∫ x e^x dx, elijo u = x dx y dv = e^x",
+      "categoria": "error_sintaxis_diferencial_u",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "En ∫ 3x^2 sin(x) dx, tomo u = 3x^2 dx y dv = sin(x)",
+      "categoria": "error_sintaxis_diferencial_u",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Dada ∫ ln(x) x dx, sea u = ln(x) dx y dv = x",
+      "categoria": "error_sintaxis_diferencial_u",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Resuelvo ∫ arctan(x) dx con u = arctan(x) dx y dv = 1",
+      "categoria": "error_sintaxis_diferencial_u",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Tomemos u = x^2 dx y dv = cos(x) para ∫ x^2 cos(x) dx",
+      "categoria": "error_sintaxis_diferencial_u",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Al ver ∫ e^x x dx, tomo u = e^x dx y dv = x",
+      "categoria": "error_sintaxis_diferencial_u",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Para ∫ (2x+1) ln(x) dx, hago u = (2x+1) dx y dv = ln(x)",
+      "categoria": "error_sintaxis_diferencial_u",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "En ∫ 5x e^{3x} dx, selecciono u = 5x dx y dv = e^{3x}",
+      "categoria": "error_sintaxis_diferencial_u",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Propongo u = sin(2x) dx y dv = x^3 para ∫ x^3 sin(2x) dx",
+      "categoria": "error_sintaxis_diferencial_u",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Dada ∫ 4x arcsin(x) dx, hago u = 4x dx, dv = arcsin(x)",
+      "categoria": "error_sintaxis_diferencial_u",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Resuelvo ∫ x^4 2^x dx, u = x^4 dx, dv = 2^x",
+      "categoria": "error_sintaxis_diferencial_u",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Sea u = cos(3x) dx y dv = 7x en ∫ 7x cos(3x) dx",
+      "categoria": "error_sintaxis_diferencial_u",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Para ∫ log(x) 3x^2 dx, tomo u = log(x) dx y dv = 3x^2",
+      "categoria": "error_sintaxis_diferencial_u",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Al integrar ∫ 9x e^{-x} dx, hago u = 9x dx y dv = e^{-x}",
+      "categoria": "error_sintaxis_diferencial_u",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "En ∫ sec^2(x) x dx, elijo u = x dx y dv = sec^2(x)",
+      "categoria": "error_sintaxis_diferencial_u",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Tomamos u = e^{4x} dx y dv = 2x^2 para ∫ 2x^2 e^{4x} dx",
+      "categoria": "error_sintaxis_diferencial_u",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Dada ∫ 6x^3 ln(x) dx, u = 6x^3 dx, dv = ln(x)",
+      "categoria": "error_sintaxis_diferencial_u",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Para ∫ x arctan(5x) dx, propongo u = x dx y dv = arctan(5x)",
+      "categoria": "error_sintaxis_diferencial_u",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "En la integral ∫ 2^x x^2 dx, u = x^2 dx, dv = 2^x",
+      "categoria": "error_sintaxis_diferencial_u",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Resuelvo ∫ 8x sin(4x) dx, u = 8x dx, dv = sin(4x)",
+      "categoria": "error_sintaxis_diferencial_u",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Para ∫ x e^x dx, elijo u = x y dv = e^x",
+      "categoria": "error_sintaxis_falta_dx",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "En ∫ 4x^2 sin(x) dx, tomo u = 4x^2 y dv = sin(x)",
+      "categoria": "error_sintaxis_falta_dx",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Dada ∫ ln(2x) x^3 dx, sea u = ln(2x) y dv = x^3",
+      "categoria": "error_sintaxis_falta_dx",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Resuelvo ∫ arctan(4x) dx con u = arctan(4x) y dv = 1",
+      "categoria": "error_sintaxis_falta_dx",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Tomemos u = 3x+1 y dv = cos(2x) para ∫ (3x+1) cos(2x) dx",
+      "categoria": "error_sintaxis_falta_dx",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Al ver ∫ e^{3x} x dx, tomo u = x y dv = e^{3x}",
+      "categoria": "error_sintaxis_falta_dx",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Para ∫ (x-5) 2^x dx, hago u = x-5 y dv = 2^x",
+      "categoria": "error_sintaxis_falta_dx",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "En ∫ 7x^3 sec^2(x) dx, selecciono u = 7x^3 y dv = sec^2(x)",
+      "categoria": "error_sintaxis_falta_dx",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Propongo u = arcsin(3x) y dv = 5x para ∫ 5x arcsin(3x) dx",
+      "categoria": "error_sintaxis_falta_dx",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Dada ∫ 9x^2 e^{-2x} dx, hago u = 9x^2, dv = e^{-2x}",
+      "categoria": "error_sintaxis_falta_dx",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Resuelvo ∫ log(x) 4x dx, u = log(x), dv = 4x",
+      "categoria": "error_sintaxis_falta_dx",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Sea u = x^3 y dv = sin(7x) en ∫ x^3 sin(7x) dx",
+      "categoria": "error_sintaxis_falta_dx",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Para ∫ 6x ln(5x) dx, tomo u = ln(5x) y dv = 6x",
+      "categoria": "error_sintaxis_falta_dx",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Al integrar ∫ x^2 arccos(x) dx, hago u = arccos(x) y dv = x^2",
+      "categoria": "error_sintaxis_falta_dx",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "En ∫ 2x csc(x)cot(x) dx, elijo u = 2x y dv = csc(x)cot(x)",
+      "categoria": "error_sintaxis_falta_dx",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Tomamos u = 5^x y dv = x^2 para ∫ x^2 5^x dx",
+      "categoria": "error_sintaxis_falta_dx",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Dada ∫ 8x^4 e^{x} dx, u = 8x^4, dv = e^{x}",
+      "categoria": "error_sintaxis_falta_dx",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Para ∫ 3x cos(x/3) dx, propongo u = 3x y dv = cos(x/3)",
+      "categoria": "error_sintaxis_falta_dx",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "En la integral ∫ 4x ln(x+2) dx, u = 4x, dv = ln(x+2)",
+      "categoria": "error_sintaxis_falta_dx",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Resuelvo ∫ x arctan(x) dx, u = arctan(x), dv = x",
+      "categoria": "error_sintaxis_falta_dx",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Para ∫ x sin(x) dx, integro directo multiplicando todo",
+      "categoria": "error_conceptual_absurdo",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "En ∫ x^2 e^x dx, hago u = x^2 * e^x y dv = dx",
+      "categoria": "error_conceptual_absurdo",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Dada ∫ ln(x) dx, aplico sustitución directa u = x",
+      "categoria": "error_conceptual_absurdo",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Resuelvo ∫ x cos(x) dx usando u = x * cos(x) y dv = dx",
+      "categoria": "error_conceptual_absurdo",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Tomemos la integral y multipliquemos u*dv, u = todo, dv = nada",
+      "categoria": "error_conceptual_absurdo",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Al ver ∫ e^x sin(x) dx, tomo u = e^x sin(x) y dv = dx",
+      "categoria": "error_conceptual_absurdo",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Para ∫ arctan(x) ln(x) dx, hago u = 1 y dv = arctan(x) ln(x) dx",
+      "categoria": "error_conceptual_absurdo",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "En ∫ x^3 2^x dx, derivo todo de una vez sin partes",
+      "categoria": "error_conceptual_absurdo",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Propongo u = ∫ x e^x dx y luego derivo",
+      "categoria": "error_conceptual_absurdo",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Dada ∫ sin(x) / x dx, uso u = sin(x) y dv = dx/x, no existe",
+      "categoria": "error_conceptual_absurdo",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Resuelvo ∫ x^2 e^{x^2} dx, hago u = e^{x^2}, dv = x^2, y digo que v = e^{x^2}",
+      "categoria": "error_conceptual_absurdo",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Sea u = dx y dv = x ln(x) en ∫ x ln(x) dx",
+      "categoria": "error_conceptual_absurdo",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Para ∫ 5x dx, integro por partes con u=5, dv=x dx",
+      "categoria": "error_conceptual_absurdo",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Al integrar ∫ e^x cos(x) dx, u = e^x cos(x), dv = dx",
+      "categoria": "error_conceptual_absurdo",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "En ∫ x^2 ln(x) dx, tomo u = x^2 ln(x) y dv = dx",
+      "categoria": "error_conceptual_absurdo",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Tomamos la función y aplicamos la regla de la cadena al revés, sin u ni dv",
+      "categoria": "error_conceptual_absurdo",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Dada ∫ 3x sin(2x) dx, hago u = 3x sin(2x), dv = dx",
+      "categoria": "error_conceptual_absurdo",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Para ∫ ln(x) e^x dx, propongo u = e^x ln(x) y dv = dx",
+      "categoria": "error_conceptual_absurdo",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "En la integral ∫ x arcsin(x) dx, resuelvo directamente como si fuera producto simple y derivo",
+      "categoria": "error_conceptual_absurdo",
+      "etiqueta": 0.0
+    },
+    {
+      "paso": "Resuelvo ∫ (2x+1) e^x dx haciendo una multiplicación directa y luego integrando cada término",
+      "categoria": "error_conceptual_absurdo",
+      "etiqueta": 0.0
+    }
+  ]
+}

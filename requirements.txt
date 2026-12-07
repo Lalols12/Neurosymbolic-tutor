@@ -1,0 +1,11 @@
+torch>=2.1.0
+transformers>=4.40.0
+accelerate>=0.28.0
+bitsandbytes>=0.43.0
+owlready2>=0.46
+sentence-transformers>=2.6.0
+faiss-cpu>=1.8.0
+gradio>=4.25.0
+LTNtorch>=1.0.1
+scikit-learn>=1.4.0
+numpy>=1.26.0
